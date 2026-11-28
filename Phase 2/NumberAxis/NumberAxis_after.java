@@ -1004,7 +1004,7 @@ public class NumberAxis extends ValueAxis implements Cloneable, Serializable {
 
             for (int i = 0; i < count; i++) {
                 double currentTickValue = lowestTickValue + (i * size);
-               String tickLabel = formatTickValue(currentTickValue);''
+               String tickLabel = formatTickValue(currentTickValue);
 
                 TextAnchor anchor;
                 TextAnchor rotationAnchor;
